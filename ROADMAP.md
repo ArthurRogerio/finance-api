@@ -115,13 +115,13 @@ Estudar: o que é migration; chave primária; unique em `email`; por que a senha
 
 Objetivo: primeiro CRUD organizado em camadas, não tudo dentro da rota.
 
-- [ ] Criar `src/modules/users/users.routes.ts`
-- [ ] Criar `src/modules/users/users.service.ts`
-- [ ] Criar `src/modules/users/users.repository.ts`
-- [ ] `POST /users` cria usuário (por enquanto aceite senha e grave um hash fake só para o fluxo; o hash real vem na Parte 5)
-- [ ] `GET /users/:id` busca um usuário
-- [ ] Nunca devolver `passwordHash` na resposta
-- [ ] Tratar e-mail duplicado com status 409
+- [x] Criar `src/modules/users/users.routes.ts`
+- [x] Criar `src/modules/users/users.service.ts`
+- [x] Criar `src/modules/users/users.repository.ts`
+- [x] `POST /users` cria usuário (por enquanto aceite senha e grave um hash fake só para o fluxo; o hash real vem na Parte 5)
+- [x] `GET /users/:id` busca um usuário
+- [x] Nunca devolver `passwordHash` na resposta
+- [x] Tratar e-mail duplicado com status 409
 
 Critério de pronto: criar um usuário e buscá-lo pelo id, sem vazar o hash.
 

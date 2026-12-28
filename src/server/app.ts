@@ -1,5 +1,6 @@
 import Fastify from 'fastify'
 import prismaPlugin from '../plugins/prisma.js'
+import { usersRoutes } from '../modules/users/users.routes.js'
 
 export function buildApp() {
   const app = Fastify({
@@ -7,6 +8,7 @@ export function buildApp() {
   })
 
   app.register(prismaPlugin)
+  app.register(usersRoutes, { prefix: '/users' })
 
   app.get('/', async () => {
     return {
