@@ -40,8 +40,8 @@ Objetivo: o projeto existir de verdade no GitHub, com TypeScript rodando.
 - [x] Criar `ROADMAP.md` com este plano e os checkboxes
 - [x] Criar `.gitignore` com `node_modules`, `.env`, `dist`
 - [x] Rodar `git init` dentro de `finance-api`
-- [ ] Criar o repositório `finance-api` no GitHub, vazio, sem README
-- [ ] Conectar o remote e fazer o primeiro push
+- [x] Criar o repositório `finance-api` no GitHub, vazio, sem README
+- [x] Conectar o remote e fazer o primeiro push
 - [x] Instalar TypeScript e tipos: `typescript`, `tsx`, `@types/node`
 - [x] Criar `tsconfig.json` com `strict: true`, `rootDir: src`, `outDir: dist`
 - [x] Ajustar `package.json`: `"type": "module"`, scripts `dev`, `build`, `start`
