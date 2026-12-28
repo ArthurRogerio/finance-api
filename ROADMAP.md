@@ -78,10 +78,10 @@ Estudar: métodos HTTP; status 200, 201, 400, 401, 404, 500; por que health chec
 
 Objetivo: nada de porta, senha ou URL hardcoded. No mercado isso vai para `.env`.
 
-- [ ] Criar `.env.example` com `PORT`, `NODE_ENV`, `DATABASE_URL`, `JWT_SECRET`
-- [ ] Criar `.env` local (esse arquivo nunca vai para o GitHub)
-- [ ] Validar as variáveis na subida do servidor; se faltar alguma, o processo não sobe
-- [ ] Usar `PORT` do ambiente em vez de número fixo
+- [x] Criar `.env.example` com `PORT`, `NODE_ENV`, `DATABASE_URL`, `JWT_SECRET`
+- [x] Criar `.env` local (esse arquivo nunca vai para o GitHub)
+- [x] Validar as variáveis na subida do servidor; se faltar alguma, o processo não sobe
+- [x] Usar `PORT` do ambiente em vez de número fixo
 
 Critério de pronto: o servidor sobe com `.env` e falha de forma clara se `JWT_SECRET` não existir.
 
