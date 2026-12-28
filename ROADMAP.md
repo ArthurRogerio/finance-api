@@ -135,13 +135,13 @@ Estudar: responsabilidade de route, service e repository; por que a rota não de
 
 Objetivo: a API recusar dado inválido e nunca vazar detalhe interno.
 
-- [ ] Instalar Zod
-- [ ] Validar body de `POST /users` (nome, e-mail, senha mínima)
-- [ ] Responder 400 com mensagem clara quando a validação falhar
-- [ ] Criar um error handler global no Fastify
-- [ ] Criar erros de aplicação (`NotFoundError`, `ConflictError`) em vez de `throw new Error` solto
-- [ ] Instalar `bcrypt` ou `argon2` e hashear a senha no cadastro
-- [ ] Trocar o hash fake da Parte 4 pelo hash real
+- [x] Instalar Zod
+- [x] Validar body de `POST /users` (nome, e-mail, senha mínima)
+- [x] Responder 400 com mensagem clara quando a validação falhar
+- [x] Criar um error handler global no Fastify
+- [x] Criar erros de aplicação (`NotFoundError`, `ConflictError`) em vez de `throw new Error` solto
+- [x] Instalar `bcrypt` ou `argon2` e hashear a senha no cadastro
+- [x] Trocar o hash fake da Parte 4 pelo hash real
 
 Critério de pronto: body inválido retorna 400; e-mail repetido retorna 409; a senha no banco é um hash.
 

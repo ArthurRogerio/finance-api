@@ -1,12 +1,14 @@
 import Fastify from 'fastify'
-import prismaPlugin from '../plugins/prisma.js'
 import { usersRoutes } from '../modules/users/users.routes.js'
+import { registerErrorHandler } from '../plugins/error-handler.js'
+import prismaPlugin from '../plugins/prisma.js'
 
 export function buildApp() {
   const app = Fastify({
     logger: true,
   })
 
+  registerErrorHandler(app)
   app.register(prismaPlugin)
   app.register(usersRoutes, { prefix: '/users' })
 

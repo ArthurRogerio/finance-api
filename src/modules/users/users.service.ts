@@ -1,10 +1,7 @@
+import bcrypt from 'bcrypt'
+import { ConflictError, NotFoundError } from '../../errors/app-error.js'
 import { usersRepository } from './users.repository.js'
-
-type CreateUserInput = {
-  name: string
-  email: string
-  password: string
-}
+import type { CreateUserInput } from './users.schema.js'
 
 type PublicUser = {
   id: string
@@ -28,27 +25,29 @@ function toPublicUser(user: {
 }
 
 export const usersService = {
-  async create(input: CreateUserInput): Promise<PublicUser | 'conflict'> {
+  async create(input: CreateUserInput): Promise<PublicUser> {
     const existingUser = await usersRepository.findByEmail(input.email)
 
     if (existingUser) {
-      return 'conflict'
+      throw new ConflictError('Email already in use')
     }
+
+    const passwordHash = await bcrypt.hash(input.password, 10)
 
     const user = await usersRepository.create({
       name: input.name,
       email: input.email,
-      passwordHash: `fake:${input.password}`,
+      passwordHash,
     })
 
     return toPublicUser(user)
   },
 
-  async findById(id: string): Promise<PublicUser | null> {
+  async findById(id: string): Promise<PublicUser> {
     const user = await usersRepository.findById(id)
 
     if (!user) {
-      return null
+      throw new NotFoundError('User not found')
     }
 
     return toPublicUser(user)
