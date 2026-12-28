@@ -95,13 +95,13 @@ Estudar: por que `.env` fica no `.gitignore`; diferença entre `.env` e `.env.ex
 
 Objetivo: persistir dados. Sem banco, a API não é backend de mercado.
 
-- [ ] Instalar PostgreSQL local **ou** criar um banco grátis no Neon/Supabase
-- [ ] Colocar a `DATABASE_URL` no `.env`
-- [ ] Instalar Prisma e inicializar em `src/database` / `prisma`
-- [ ] Criar o model `User` (`id`, `name`, `email`, `passwordHash`, `createdAt`)
-- [ ] Rodar a primeira migration
-- [ ] Criar um plugin Fastify que conecta o Prisma e fecha a conexão ao encerrar
-- [ ] Confirmar no Prisma Studio ou no cliente SQL que a tabela existe
+- [x] Instalar PostgreSQL local **ou** criar um banco grátis no Neon/Supabase
+- [x] Colocar a `DATABASE_URL` no `.env`
+- [x] Instalar Prisma e inicializar em `src/database` / `prisma`
+- [x] Criar o model `User` (`id`, `name`, `email`, `passwordHash`, `createdAt`)
+- [x] Rodar a primeira migration
+- [x] Criar um plugin Fastify que conecta o Prisma e fecha a conexão ao encerrar
+- [x] Confirmar no Prisma Studio ou no cliente SQL que a tabela existe
 
 Critério de pronto: a migration cria a tabela `User` no PostgreSQL.
 
