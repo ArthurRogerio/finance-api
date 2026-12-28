@@ -60,11 +60,11 @@ Estudar: diferença entre `dependencies` e `devDependencies`; o que `tsx` faz; p
 
 Objetivo: entender request, response e status code. Isso é a base de qualquer API.
 
-- [ ] Criar `GET /health` que devolve `{ "status": "ok" }` com status 200
-- [ ] Testar no navegador ou no Insomnia/Thunder Client
-- [ ] Criar `GET /` só para ver o Fastify responder JSON
-- [ ] Ler o log do Fastify (ele usa Pino) e identificar método, URL e status
-- [ ] Separar a criação do app (`app.ts`) da subida do servidor (`server.ts`)
+- [x] Criar `GET /health` que devolve `{ "status": "ok" }` com status 200
+- [x] Testar no navegador ou no Insomnia/Thunder Client
+- [x] Criar `GET /` só para ver o Fastify responder JSON
+- [x] Ler o log do Fastify (ele usa Pino) e identificar método, URL e status
+- [x] Separar a criação do app (`app.ts`) da subida do servidor (`server.ts`)
 
 Critério de pronto: `GET /health` responde 200.
 
